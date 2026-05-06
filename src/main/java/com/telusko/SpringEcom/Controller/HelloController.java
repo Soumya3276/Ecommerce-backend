@@ -12,6 +12,6 @@ public class HelloController {
     @GetMapping("/hello")
     public String greet()
     {
-        return "Welcome to telusko." ;
+        return "Welcome to sourleaf." ;
     }
 }
